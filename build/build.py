@@ -246,7 +246,8 @@ def build_demo():
         {"custom_id": "rooftops", "field_type": "select", "field_label": "Rooftops", "field_options": "Select…|\n1\n2–5\n6–15\n16–30\n30+", "required": "true", "width": "50"},
         {"custom_id": "role", "field_label": "Your role", "placeholder": "e.g. Dealer Principal, GM", "width": "50"},
         {"custom_id": "email", "field_type": "email", "field_label": "Work email", "placeholder": "you@dealership.com", "required": "true", "width": "50"},
-        {"custom_id": "phone", "field_type": "tel", "field_label": "Phone", "placeholder": "(555) 555-5555", "width": "50"},
+        # Plain text: Elementor's "tel" type rejects spaces, so "(312) 555-0100" failed validation.
+        {"custom_id": "phone", "field_type": "text", "field_label": "Phone", "placeholder": "(555) 555-5555", "width": "50"},
         # Optional, unticked marketing opt-in; shows as "Updates" in the submission email.
         {"custom_id": "updates", "field_type": "checkbox", "field_label": "Updates",
          "field_options": "Send me occasional updates about Halo. Unsubscribe anytime.", "width": "100"},
@@ -271,6 +272,7 @@ def build_demo():
         email_from="email@drivehalo.ai",
         email_from_name="Halo",
         email_reply_to='[field id="email"]',
+        custom_messages="yes",  # without this Elementor ignores the messages below
         success_message=c["success"],
         error_message="Something went wrong. Email hello@drivehalo.ai and we'll take it from there.",
         required_field_message="Required.",
