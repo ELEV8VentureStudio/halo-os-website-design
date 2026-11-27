@@ -22,7 +22,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "build" / "out"
 CA = "/root/.ccr/ca-bundle.crt"
 PASSWORD = os.environ.get("HALO_PREVIEW_PASSWORD", "HaloPreview27")
-# Wait list submissions go to everyone here (Elementor takes a comma-separated list).
+# Beta requests go to everyone here (Elementor takes a comma-separated list).
 FORM_RECIPIENTS = [
     "hello@drivehalo.ai",
     "trace@weareelev8.com",
@@ -255,7 +255,7 @@ def build_demo():
         f["_id"] = _id()
     form = widget(
         "form", "hv2-form",
-        form_name="Wait List",
+        form_name="Beta Request",
         form_fields=fields,
         show_labels="yes",
         mark_required="",
@@ -263,7 +263,7 @@ def build_demo():
         button_width="100",
         submit_actions=["email"],
         email_to=", ".join(FORM_RECIPIENTS),
-        email_subject='Halo wait list: [field id="dealership"] ([field id="rooftops"] rooftops)',
+        email_subject='Halo beta request: [field id="dealership"] ([field id="rooftops"] rooftops)',
         email_content="[all-fields]",
         # Plain text, no "Powered by Elementor" credit or visitor UA/IP: fewer spam signals, less personal data.
         email_content_type="plain",
@@ -502,7 +502,7 @@ def main():
                                     "ast-hfb-mobile-header-display": "disabled"})
     for key in content.PAGES:
         pages[key] = upsert_page(key, content.PAGES[key]["title"], build_pillar(key), args.dry_run)
-    pages["waitlist"] = upsert_page("waitlist", "Join the Wait List", build_demo(), args.dry_run)
+    pages["waitlist"] = upsert_page("waitlist", "Join our Beta", build_demo(), args.dry_run)
 
     menu_slug = ensure_menu(pages, args.dry_run)
     site_wide = [{"type": "include", "name": "general", "sub_name": "", "sub_id": ""}]

@@ -44,7 +44,7 @@ CTA_LABEL = "Join our Beta"
 
 CTA = {
     "h2": "See Halo on your own stores’ numbers.",
-    "body": "Halo onboards a limited number of dealer groups by invitation. Join the wait list to see if yours is a fit.",
+    "body": "Halo onboards a limited number of dealer groups by invitation. Join our beta to see if yours is a fit.",
     "button": "Join our Beta",
 }
 
@@ -223,16 +223,16 @@ PAGES["faqs"]["body_html"] = '<div class="hv2-faq">' + "".join(
     for i, (q, a) in enumerate(FAQS, 1)) + "</div>"
 
 DEMO = {
-    "label": "Wait list · By invitation",
+    "label": "Beta · By invitation",
     "h1": "See Halo on your own numbers.",
-    "lead": "Halo is invite-only. We onboard a limited number of dealer groups at a time so every rollout gets the attention it needs. Join the wait list and tell us about your group.",
+    "lead": "Halo is invite-only. We onboard a limited number of dealer groups at a time so every rollout gets the attention it needs. Join our beta and tell us about your group.",
     "next": [
         "A real person reviews every request. No automated drip.",
         "If your group is a fit, we’ll reach out with an invitation and a walkthrough.",
         "The walkthrough focuses on your stores, not a canned slide deck.",
     ],
     "button": "Join our Beta",
-    "success": "You’re on the list. If your group is a fit, we’ll reach out with an invitation.",
+    "success": "Thanks, your beta request is in. If your group is a fit, we’ll reach out with an invitation.",
 }
 
 FOOTER = {
@@ -275,7 +275,7 @@ PRIVACY_SECTIONS = [
 <p>Halo OS (“Halo,” “we”) provides an AI operating system for automotive dealers. This policy explains how we handle information on our website and in our platform.</p>"""),
     ("Two kinds of information", """
 <ul>
-<li><strong>Information about you as a website visitor or user:</strong> your name, work email, phone number, company, role, and number of rooftops when you join the wait list, and how you use our website and platform.</li>
+<li><strong>Information about you as a website visitor or user:</strong> your name, work email, phone number, company, role, and number of rooftops when you request to join our beta, and how you use our website and platform.</li>
 <li><strong>Dealer data:</strong> information our dealer customers connect to Halo, such as deal, vehicle, customer and operational data. We process it on behalf of our dealer customers, under our contracts with them. If you’re a car buyer whose information a dealer holds, contact that dealer.</li>
 </ul>"""),
     ("How we use information", """
@@ -367,7 +367,7 @@ SEO = {
     "security": (None, "Your data. Your control. Every dealer group gets a private environment, role-based access, encryption, and AI that isn’t trained on your data."),
     "about": (None, "Dealer DNA. Silicon Valley ingenuity. Why Halo exists, and the dealership leadership and technology experience behind it."),
     "faqs": (None, "Straight answers about Halo: what it replaces, how setup works, which systems it connects to, starting with one store, and how your data is handled."),
-    "waitlist": (None, "Halo onboards a limited number of dealer groups by invitation. Join the wait list to see Halo on your own stores’ numbers."),
+    "waitlist": (None, "Halo onboards a limited number of dealer groups by invitation. Join our beta to see Halo on your own stores’ numbers."),
     "privacy-policy": (None, "How Halo handles information on our website and in our platform, and the choices you have."),
     "terms": (None, "The terms for using drivehalo.ai, the Halo website."),
 }

@@ -7,7 +7,7 @@ Based on the client's "Halo Security, Privacy and Terms copy" (Oct 28, 2026).
 ## Changes made for the live site
 
 - **Analytics corrected:** client draft said the site uses Google Analytics. The live site runs Cloudflare Web Analytics (cookieless) and Google Fonts only (verified 2026-10-28). If GA4 or ad pixels are added later, update the policy and add cookie consent first.
-- **Wait list fields added** to "Information about you": phone number, role, number of rooftops (the form collects them).
+- **Beta request form fields added** to "Information about you": phone number, role, number of rooftops (the form collects them).
 - **Placeholders:** [Halo legal entity] → "Halo OS"; [privacy email] / [Email] → hello@drivehalo.ai; [date] → January 2026.
 - **Omitted until provided:** mailing address (both pages) and the Governing law clause in Terms ("[state]").
 - **FAQ "Who owns the data? You do."** reworded to "What happens to our data?" — ownership isn't in a customer contract yet.
@@ -31,7 +31,7 @@ Halo OS (“Halo,” “we”) provides an AI operating system for automotive de
 
 ## 2. Two kinds of information
 
-- **Information about you as a website visitor or user:** your name, work email, phone number, company, role, and number of rooftops when you join the wait list, and how you use our website and platform.
+- **Information about you as a website visitor or user:** your name, work email, phone number, company, role, and number of rooftops when you request to join our beta, and how you use our website and platform.
 
 - **Dealer data:** information our dealer customers connect to Halo, such as deal, vehicle, customer and operational data. We process it on behalf of our dealer customers, under our contracts with them. If you’re a car buyer whose information a dealer holds, contact that dealer.
 
