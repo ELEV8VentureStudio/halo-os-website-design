@@ -30,7 +30,7 @@ HOME = {
     "label": "Halo OS — By invitation, for select dealer groups",
     "h1": "Total Command of&nbsp;Your Dealership.",  # nbsp keeps the break at "Total Command / of Your Dealership."
     "tagline": "Your Dealership. <em>Your Data.</em> Powered by AI.",
-    "primary": "Join the Wait List",
+    "primary": "Join our Beta",
     # Typeset wordmarks until official logo files are supplied (brand use to be confirmed).
     "works_with_label": "Works with the platforms you already run",
     "works_with": [
@@ -40,12 +40,12 @@ HOME = {
     ],
 }
 
-CTA_LABEL = "Join the Wait List"
+CTA_LABEL = "Join our Beta"
 
 CTA = {
     "h2": "See Halo on your own stores’ numbers.",
     "body": "Halo onboards a limited number of dealer groups by invitation. Join the wait list to see if yours is a fit.",
-    "button": "Join the Wait List",
+    "button": "Join our Beta",
 }
 
 PAGES = {
@@ -231,7 +231,7 @@ DEMO = {
         "If your group is a fit, we’ll reach out with an invitation and a walkthrough.",
         "The walkthrough focuses on your stores, not a canned slide deck.",
     ],
-    "button": "Join the Wait List",
+    "button": "Join our Beta",
     "success": "You’re on the list. If your group is a fit, we’ll reach out with an invitation.",
 }
 
@@ -250,7 +250,7 @@ FOOTER = {
         {"title": "Product", "links": [("Platform", f"{SITE}/platform/"), ("The Halo Effect", f"{SITE}/the-halo-effect/"),
                                         ("How It Works", f"{SITE}/how-it-works/"), ("Security", f"{SITE}/security/")]},
         {"title": "Company", "links": [("About", f"{SITE}/about/"), ("FAQs", f"{SITE}/faqs/"),
-                                        ("Join the Wait List", f"{SITE}/waitlist/")]},
+                                        ("Join our Beta", f"{SITE}/waitlist/")]},
         {"title": "Legal", "links": [("Privacy Policy", f"{SITE}/privacy-policy/"), ("Terms of Use", f"{SITE}/terms/")]},
     ],
     "legal": "© 2026 Halo OS. All rights reserved.",
